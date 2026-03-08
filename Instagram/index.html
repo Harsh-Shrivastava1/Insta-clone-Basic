@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-top">
+            <div class="logo">
+                <img src="data:image/jpeg;base64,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" alt="Instagram">
+                <span class="logo-text">Instagram</span>
+            </div>
+            <a href="#" class="nav-item">
+                <svg aria-label="Home" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                    <path d="M9.005 16.545a2.997 2.997 0 0 1 2.997-2.997A2.997 2.997 0 0 1 15 16.545V22h7V11.543L12 2 2 11.543V22h7.005Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                </svg>
+                <span>Home</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg aria-label="Search" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                    <path d="M19 10.5A8.5 8.5 0 1 1 10.5 2a8.5 8.5 0 0 1 8.5 8.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    <line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="16.511" x2="22" y1="16.511" y2="22"/>
+                </svg>
+                <span>Search</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg aria-label="Explore" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                    <polygon fill="none" points="13.941 13.953 7.581 16.424 10.06 10.056 16.42 7.585 13.941 13.953" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    <circle cx="12" cy="12" fill="none" r="10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                </svg>
+                <span>Explore</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg aria-label="Messenger" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                    <path d="M12.003 2.001a9.705 9.705 0 1 1 0 19.41 10.792 10.792 0 0 1-2.186-.226l-2.272.535a1.197 1.197 0 0 1-1.46-1.009L5.8 18.74a9.765 9.765 0 0 1-3.798-7.735c0-5.38 4.47-9.003 10.001-9.003ZM8.5 10.5l-2 2.5 4 -2 2 2 2 -2.5 -4 2Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.739"/>
+                </svg>
+                <span>Messages</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg aria-label="Notifications" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                    <path d="M16.792 3.904A4.989 4.989 0 0 1 21.5 9.122c0 3.072-2.652 4.959-5.197 7.222-2.512 2.243-3.865 3.469-4.303 3.752-.477-.309-1.834-1.535-4.303-3.752C5.141 14.072 2.5 12.167 2.5 9.122a4.989 4.989 0 0 1 4.708-5.218 4.21 4.21 0 0 1 3.675 1.941c.84 1.175.98 1.763 1.12 1.763s.278-.588 1.11-1.766a4.17 4.17 0 0 1 3.679-1.938Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+                </svg>
+                <span>Notifications</span>
+            </a>
+            <a href="#" class="nav-item">
+                <svg aria-label="New post" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                    <path d="M2 12v3.45c0 2.849.698 4.005 1.606 4.944.94.909 2.098 1.608 4.946 1.608h6.896c2.848 0 4.006-.7 4.946-1.608C21.302 19.455 22 18.3 22 15.45V8.552c0-2.849-.698-4.006-1.606-4.945C19.454 2.7 18.296 2 15.448 2H8.552c-2.848 0-4.006.699-4.946 1.607C2.698 4.547 2 5.703 2 8.552Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                    <line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="6.545" x2="17.455" y1="12.001" y2="12.001"/>
+                    <line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="12.003" x2="12.003" y1="6.545" y2="17.455"/>
+                </svg>
+                <span>Create</span>
+            </a>
+            <a href="#" class="nav-item">
+                <div class="nav-profile-pic">
+                    <img src="https://ui-avatars.com/api/?name=RS&background=333&color=fff&size=24" alt="Profile">
+                </div>
+                <span>Profile</span>
+            </a>
+        </div>
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-item">
+                <svg aria-label="Settings" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                    <line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="3" x2="21" y1="4" y2="4"/>
+                    <line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="3" x2="21" y1="12" y2="12"/>
+                    <line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" x1="3" x2="21" y1="20" y2="20"/>
+                </svg>
+                <span>More</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="feed">
+            <div class="stories">
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=AK&background=E4405F&color=fff&size=56" alt="arjun">
+                    </div>
+                    <span class="story-username">arjun_kr...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=PS&background=833AB4&color=fff&size=56" alt="priya">
+                    </div>
+                    <span class="story-username">priya_sha...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring active">
+                        <img src="https://ui-avatars.com/api/?name=RK&background=F77737&color=fff&size=56" alt="rahul">
+                    </div>
+                    <span class="story-username">rahul_ku...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=NP&background=FCAF45&color=fff&size=56" alt="neha">
+                    </div>
+                    <span class="story-username">neha_pat...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=VR&background=405DE6&color=fff&size=56" alt="vikram">
+                    </div>
+                    <span class="story-username">vikram_r...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=AM&background=5B51D8&color=fff&size=56" alt="ananya">
+                    </div>
+                    <span class="story-username">ananya_m...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=SG&background=C13584&color=fff&size=56" alt="suresh">
+                    </div>
+                    <span class="story-username">suresh_g...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=KV&background=E1306C&color=fff&size=56" alt="kavita">
+                    </div>
+                    <span class="story-username">kavita_v...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=MJ&background=FD1D1D&color=fff&size=56" alt="manish">
+                    </div>
+                    <span class="story-username">manish_j...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=DP&background=F56040&color=fff&size=56" alt="divya">
+                    </div>
+                    <span class="story-username">divya_pa...</span>
+                </div>
+                <div class="story">
+                    <div class="story-ring">
+                        <img src="https://ui-avatars.com/api/?name=RT&background=FFDC80&color=333&size=56" alt="ravi">
+                    </div>
+                    <span class="story-username">ravi_tri...</span>
+                </div>
+            </div>
+
+            <article class="post">
+                <div class="post-header">
+                    <div class="post-user-info">
+                        <div class="post-avatar">
+                            <img src="https://ui-avatars.com/api/?name=RK&background=F77737&color=fff&size=32" alt="rahul_kumar">
+                        </div>
+                        <span class="post-username">rahul_kumar_official</span>
+                    </div>
+                    <button class="post-more-btn">
+                        <svg aria-label="More options" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                            <circle cx="12" cy="12" r="1.5"/><circle cx="6" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=600&fit=crop" alt="Conference event">
+                    <button class="carousel-btn carousel-prev">
+                        <svg height="16" width="16" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6" stroke="white" stroke-width="2" fill="none"/></svg>
+                    </button>
+                    <button class="carousel-btn carousel-next">
+                        <svg height="16" width="16" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke="white" stroke-width="2" fill="none"/></svg>
+                    </button>
+                </div>
+                <div class="post-actions">
+                    <div class="post-actions-left">
+                        <button class="action-btn">
+                            <svg aria-label="Like" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                                <path d="M16.792 3.904A4.989 4.989 0 0 1 21.5 9.122c0 3.072-2.652 4.959-5.197 7.222-2.512 2.243-3.865 3.469-4.303 3.752-.477-.309-1.834-1.535-4.303-3.752C5.141 14.072 2.5 12.167 2.5 9.122a4.989 4.989 0 0 1 4.708-5.218 4.21 4.21 0 0 1 3.675 1.941c.84 1.175.98 1.763 1.12 1.763s.278-.588 1.11-1.766a4.17 4.17 0 0 1 3.679-1.938Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </button>
+                        <button class="action-btn">
+                            <svg aria-label="Comment" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                                <path d="M20.656 17.008a9.993 9.993 0 1 0-3.59 3.615L22 22Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/>
+                            </svg>
+                        </button>
+                        <button class="action-btn">
+                            <svg aria-label="Share Post" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                                <line fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" x1="22" x2="9.218" y1="3" y2="10.083"/>
+                                <polygon fill="none" points="11.698 20.334 22 3.001 2 3.001 9.218 10.084 11.698 20.334" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="post-actions-right">
+                        <button class="action-btn">
+                            <svg aria-label="Save" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                                <polygon fill="none" points="20 21 12 13.44 4 21 4 3 20 3 20 21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="carousel-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <div class="post-likes">
+                    <div class="like-avatars">
+                        <img src="https://ui-avatars.com/api/?name=PS&background=random&size=20" alt="">
+                        <img src="https://ui-avatars.com/api/?name=AK&background=random&size=20" alt="">
+                    </div>
+                    <span>Liked by <strong>priya_sharma</strong> and <strong>others</strong></span>
+                </div>
+                <div class="post-caption">
+                    <span><strong>rahul_kumar_official</strong> AS IRON SHARPENS IRON ~ SOCAL MEN'S CONFERENCE Eight thousand men attended the free event at the Anaheim Convention...</span>
+                    <button class="more-btn">more</button>
+                </div>
+                <button class="view-comments">View all 7 comments</button>
+                <span class="post-time">3 DAYS AGO</span>
+                <div class="add-comment">
+                    <span class="comment-emoji">
+                        <svg aria-label="Emoji" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                            <path d="M15.83 10.997a1.167 1.167 0 1 0 1.167 1.167 1.167 1.167 0 0 0-1.167-1.167Zm-6.5 1.167a1.167 1.167 0 1 0-1.166 1.167 1.167 1.167 0 0 0 1.166-1.167Zm5.163 3.24a3.406 3.406 0 0 1-4.982.007 1 1 0 1 0-1.557 1.256 5.397 5.397 0 0 0 8.09 0 1 1 0 0 0-1.55-1.263ZM12 .503a11.5 11.5 0 1 0 11.5 11.5A11.513 11.513 0 0 0 12 .503Zm0 21a9.5 9.5 0 1 1 9.5-9.5 9.51 9.51 0 0 1-9.5 9.5Z"/>
+                        </svg>
+                    </span>
+                    <input type="text" placeholder="Add a comment...">
+                    <button class="post-comment-btn">Post</button>
+                </div>
+            </article>
+
+            <article class="post">
+                <div class="post-header">
+                    <div class="post-user-info">
+                        <div class="post-avatar">
+                            <img src="https://ui-avatars.com/api/?name=AK&background=E4405F&color=fff&size=32" alt="arjun_kapoor">
+                        </div>
+                        <div class="post-user-details">
+                            <span class="post-username">arjun_kapoor_</span>
+                            <span class="post-location">Mumbai, Maharashtra</span>
+                        </div>
+                    </div>
+                    <button class="post-more-btn">
+                        <svg aria-label="More options" fill="currentColor" height="24" viewBox="0 0 24 24" width="24">
+                            <circle cx="12" cy="12" r="1.5"/><circle cx="6" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=600&h=600&fit=crop" alt="Landscape">
+                </div>
+            </article>
+        </div>
+
+        <aside class="right-sidebar">
+            <div class="profile-card">
+                <div class="profile-card-avatar">
+                    <img src="https://ui-avatars.com/api/?name=RS&background=333&color=fff&size=56" alt="rohit_singh">
+                </div>
+                <div class="profile-card-info">
+                    <span class="profile-card-username">rohit_singh_</span>
+                    <span class="profile-card-name">ROHIT SINGH</span>
+                </div>
+                <button class="switch-btn">Switch</button>
+            </div>
+
+            <div class="suggestions">
+                <div class="suggestions-header">
+                    <span class="suggestions-title">Suggestions For You</span>
+                    <button class="see-all-btn">See All</button>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-avatar">
+                        <img src="https://ui-avatars.com/api/?name=AD&background=E4405F&color=fff&size=32" alt="amit_dubey">
+                    </div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">amit_dubey</span>
+                        <span class="suggestion-detail">Followed by priya_sharma</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-avatar">
+                        <img src="https://ui-avatars.com/api/?name=SM&background=833AB4&color=fff&size=32" alt="sneha_mishra">
+                    </div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">sneha_mishra</span>
+                        <span class="suggestion-detail">Followed by neha_patel95 + 6 more</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-avatar">
+                        <img src="https://ui-avatars.com/api/?name=KJ&background=F77737&color=fff&size=32" alt="karan_joshi">
+                    </div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">karan_joshi</span>
+                        <span class="suggestion-detail">Suggested for you</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-avatar">
+                        <img src="https://ui-avatars.com/api/?name=MG&background=FCAF45&color=fff&size=32" alt="meera_gupta">
+                    </div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">meera_gupta</span>
+                        <span class="suggestion-detail">Followed by vikram_raj + 3 more</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="suggestion-item">
+                    <div class="suggestion-avatar">
+                        <img src="https://ui-avatars.com/api/?name=DV&background=405DE6&color=fff&size=32" alt="deepak_verma">
+                    </div>
+                    <div class="suggestion-info">
+                        <span class="suggestion-username">deepak_verma</span>
+                        <span class="suggestion-detail">Followed by ananya_m + 5 more</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+
+            
+        </aside>
+    </main>
+</body>
+</html>
